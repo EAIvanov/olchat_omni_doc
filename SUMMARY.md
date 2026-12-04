@@ -54,6 +54,7 @@
   * [Форматирование текста](ispolzovanie/poluchenie-i-otpravka-soobshenii/formatirovanie-teksta.md)
 * [Виджет в карточке CRM](ispolzovanie/vidzhet-v-kartochke-crm.md)
 * [Виджет в карточке смарт-процесса](ispolzovanie/vidzhet-v-kartochke-smart-processa.md)
+* [Copy of Виджет в карточке смарт-процесса](ispolzovanie/vidzhet-v-kartochke-smart-processa-1.md)
 * [REST API](ispolzovanie/rest-api.md)
 
 ## Возможности
