@@ -69,7 +69,6 @@
 ## Роботы и активити
 
 * [Роботы и активити (действия) бизнес-процессов](roboty-i-aktiviti/roboty-i-aktiviti-deistviya-biznes-processov/README.md)
-  * [Настройка отправки файла в зависимости от источника](roboty-i-aktiviti/roboty-i-aktiviti-deistviya-biznes-processov/nastroika-otpravki-faila-v-zavisimosti-ot-istochnika.md)
   * [Открытые линии](roboty-i-aktiviti/roboty-i-aktiviti-deistviya-biznes-processov/otkrytye-linii/README.md)
     * [Управление участниками чата](roboty-i-aktiviti/roboty-i-aktiviti-deistviya-biznes-processov/otkrytye-linii/upravlenie-uchastnikami-chata.md)
     * [Перевести диалог на другого оператора/линию](roboty-i-aktiviti/roboty-i-aktiviti-deistviya-biznes-processov/otkrytye-linii/perevesti-dialog-na-drugogo-operatora-liniyu.md)
@@ -120,6 +119,7 @@
     * [Привязка группы к CRM](roboty-i-aktiviti/roboty-i-aktiviti-deistviya-biznes-processov/whatsapp/privyazka-gruppy-k-crm.md)
     * [Редактировать сообщение](roboty-i-aktiviti/roboty-i-aktiviti-deistviya-biznes-processov/whatsapp/redaktirovat-soobshenie.md)
 * [Copy of Роботы и активити (действия) бизнес-процессов](roboty-i-aktiviti/roboty-i-aktiviti-deistviya-biznes-processov-1.md)
+* [Настройка отправки файла в зависимости от источника](roboty-i-aktiviti/nastroika-otpravki-faila-v-zavisimosti-ot-istochnika.md)
 
 ## Групповые чаты
 
