@@ -119,6 +119,7 @@
     * [Привязка группы к CRM](roboty-i-aktiviti/roboty-i-aktiviti-deistviya-biznes-processov/whatsapp/privyazka-gruppy-k-crm.md)
     * [Редактировать сообщение](roboty-i-aktiviti/roboty-i-aktiviti-deistviya-biznes-processov/whatsapp/redaktirovat-soobshenie.md)
 * [Copy of Роботы и активити (действия) бизнес-процессов](roboty-i-aktiviti/roboty-i-aktiviti-deistviya-biznes-processov-1.md)
+* [Настройка отправки файла в зависимости от источника](roboty-i-aktiviti/nastroika-otpravki-faila-v-zavisimosti-ot-istochnika.md)
 
 ## Групповые чаты
 
