@@ -56,6 +56,8 @@
 * Контакт.
 * Компания.
 
+После привязки группа появится в карточке этого элемента CRM — в виджете **Олчат ОМНИ**, в блоке [**Привязанные группы**](../ispolzovanie/vidzhet-v-kartochke-crm.md#privyazannye-gruppy).
+
 ### Настройки по умолчанию
 
 <figure><img src="../.gitbook/assets/{6555BC26-6443-478E-AB20-93088041D7E3}.png" alt=""><figcaption></figcaption></figure>
