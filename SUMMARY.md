@@ -114,6 +114,7 @@
     * [Ожидание ответа](roboty-i-aktiviti/roboty-i-aktiviti-deistviya-biznes-processov/maks-bot/ozhidanie-otveta.md)
   * [Telegram](roboty-i-aktiviti/roboty-i-aktiviti-deistviya-biznes-processov/telegram/README.md)
     * [Создать диалог в ОЛ](roboty-i-aktiviti/roboty-i-aktiviti-deistviya-biznes-processov/telegram/sozdat-dialog-v-ol.md)
+    * [Отправить файл](roboty-i-aktiviti/roboty-i-aktiviti-deistviya-biznes-processov/telegram/otpravit-fail.md)
   * [WhatsApp](roboty-i-aktiviti/roboty-i-aktiviti-deistviya-biznes-processov/whatsapp/README.md)
     * [Информация о чате](roboty-i-aktiviti/roboty-i-aktiviti-deistviya-biznes-processov/whatsapp/informaciya-o-chate.md)
     * [Привязка группы к CRM](roboty-i-aktiviti/roboty-i-aktiviti-deistviya-biznes-processov/whatsapp/privyazka-gruppy-k-crm.md)
