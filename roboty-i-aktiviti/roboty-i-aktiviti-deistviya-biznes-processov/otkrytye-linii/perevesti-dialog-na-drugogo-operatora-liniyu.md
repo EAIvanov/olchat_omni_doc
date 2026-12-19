@@ -14,7 +14,7 @@ hidden: true
 
 Добавьте робота так: **Роботы → Создать → Выбор стадии → Другие роботы → \[Олчат ОМНИ] \[ОЛ] Перевести диалог на другого оператора/линию → Добавить**.
 
-<figure><img src="../../../.gitbook/assets/image (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 Заполните параметры:
 
@@ -24,7 +24,7 @@ hidden: true
 
 Нажмите **СОХРАНИТЬ**.
 
-<figure><img src="../../../.gitbook/assets/image (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 Робот возвращает следующие дополнительные результаты:
 
@@ -39,11 +39,10 @@ hidden: true
 
 <figure><img src="../../../.gitbook/assets/image (804).png" alt=""><figcaption></figcaption></figure>
 
-&#x20;Настройте те же параметры, что и для робота:
+Настройте те же параметры, что и для робота:
 
 * **ID диалога** — укажите идентификатор диалога Открытой линии, который необходимо перенаправить.
 * **ID пользователя или ID линии** — укажите ID оператора или линии, на которую необходимо перевести диалог.
 * **Запускать от имени** — выберите сотрудника, от имени которого будет выполняться робот.
 
 <figure><img src="../../../.gitbook/assets/image (829).png" alt=""><figcaption></figcaption></figure>
-

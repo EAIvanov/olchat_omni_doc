@@ -26,7 +26,7 @@
 
 ## Настройка активити (действия) бизнес-процесса
 
-<figure><img src="../../../.gitbook/assets/image (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 В бизнес-процессе добавьте действие «\[Олчат ОМНИ] \[MAX] Отправить сообщение» и настройте те же параметры, что и для робота:
 
@@ -36,7 +36,7 @@
 
 <figure><img src="../../../.gitbook/assets/image (1101).png" alt=""><figcaption></figcaption></figure>
 
-## Особенности&#x20;
+## Особенности
 
 В МАКС номер телефона клиента может быть скрыт настройками конфиденциальности. В этом случае:
 
