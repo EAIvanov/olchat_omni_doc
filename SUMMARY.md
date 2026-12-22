@@ -123,6 +123,7 @@
 ## Групповые чаты
 
 * [Групповые чаты](gruppovye-chaty/gruppovye-chaty.md)
+* [Особенности работы групп WhatsApp](gruppovye-chaty/osobennosti-raboty-grupp-whatsapp.md)
 
 ## Вопросы и ответы
 
