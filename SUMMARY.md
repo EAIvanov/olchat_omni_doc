@@ -1,7 +1,6 @@
 # Table of contents
 
 * [Знакомство с Олчат ОМНИ](README.md)
-* [Copy of Знакомство с Олчат ОМНИ](copy-of-znakomstvo-s-olchat-omni.md)
 * [Важная информация](vazhnaya-informaciya.md)
 * [Возможности Олчат ОМНИ](vozmozhnosti-olchat-omni.md)
 * [Правила эффективного взаимодействия со службой поддержки](pravila-effektivnogo-vzaimodeistviya-so-sluzhboi-podderzhki.md)
@@ -32,7 +31,6 @@
 * [Панель приложения](interfeisy-prilozheniya/panel-prilozheniya.md)
 * [Настройки коннектора](interfeisy-prilozheniya/nastroiki-konnektora.md)
 * [Настройки приложения](interfeisy-prilozheniya/nastroiki-prilozheniya.md)
-* [Copy of Настройки приложения](interfeisy-prilozheniya/nastroiki-prilozheniya-1.md)
 * [Уведомления](interfeisy-prilozheniya/uvedomleniya.md)
 
 ## Аккаунты и авторизация
@@ -120,12 +118,12 @@
     * [Привязка группы к CRM](roboty-i-aktiviti/roboty-i-aktiviti-deistviya-biznes-processov/whatsapp/privyazka-gruppy-k-crm.md)
     * [Редактировать сообщение](roboty-i-aktiviti/roboty-i-aktiviti-deistviya-biznes-processov/whatsapp/redaktirovat-soobshenie.md)
     * [Отправить файл](roboty-i-aktiviti/roboty-i-aktiviti-deistviya-biznes-processov/whatsapp/otpravit-fail.md)
-* [Copy of Роботы и активити (действия) бизнес-процессов](roboty-i-aktiviti/roboty-i-aktiviti-deistviya-biznes-processov-1.md)
 * [Настройка отправки файла в зависимости от источника](roboty-i-aktiviti/nastroika-otpravki-faila-v-zavisimosti-ot-istochnika.md)
 
 ## Групповые чаты
 
 * [Групповые чаты](gruppovye-chaty/gruppovye-chaty.md)
+* [Особенности работы групп WhatsApp](gruppovye-chaty/osobennosti-raboty-grupp-whatsapp.md)
 
 ## Вопросы и ответы
 
