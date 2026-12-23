@@ -25,7 +25,7 @@
 
     Остальные параметры можно оставить без изменений.<br>
 
-    <figure><img src="../../../.gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/image (3).png" alt=""><figcaption></figcaption></figure>
 3.  **Сохраните настройки.**
 
     Нажмите **СОХРАНИТЬ**.
