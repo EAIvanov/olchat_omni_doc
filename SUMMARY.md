@@ -61,6 +61,12 @@
 * [Шаблоны сообщений](vozmozhnosti/shablony-soobshenii.md)
 * [Бот-помощник](vozmozhnosti/bot-pomoshnik.md)
 * [Шорткоды](vozmozhnosti/shortkody.md)
+* [Copy of Шорткоды](vozmozhnosti/shortkody-1/README.md)
+  * [Отправка файлов](vozmozhnosti/shortkody-1/otpravka-failov.md)
+  * [Отправка голосовых сообщений](vozmozhnosti/shortkody-1/otpravka-golosovykh-soobshenii.md)
+  * [Отправка визиток](vozmozhnosti/shortkody-1/otpravka-vizitok.md)
+  * [Отправка геопозиции](vozmozhnosti/shortkody-1/otpravka-geopozicii.md)
+  * [Отправка ссылок](vozmozhnosti/shortkody-1/otpravka-ssylok.md)
 * [Расширение возможностей](vozmozhnosti/rasshirenie-vozmozhnostei.md)
 * [ИИ-коннектор](vozmozhnosti/copy-of-ii-konnektor.md)
 
