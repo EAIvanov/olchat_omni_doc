@@ -30,7 +30,7 @@
     <figure><img src="../.gitbook/assets/{04A2BCE7-EF56-4282-8D7D-5EFEC13506C9}.png" alt=""><figcaption></figcaption></figure>
 2.  Перейдите в раздел **ИИ-коннектор**.<br>
 
-    <figure><img src="../.gitbook/assets/{31D0157F-913E-4E45-A80B-035F4EBFB218}.png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../.gitbook/assets/{857C26A3-58F4-48DB-8F52-C51E037A1079}.png" alt=""><figcaption></figcaption></figure>
 3. Выберите подходящий способ подключения и следуйте инструкциям в интерфейсе приложения.
 
 Поддерживается подключение к ChatGPT, Claude.ai, Claude Desktop, Cursor и Битрикс24 Коворк Код.
