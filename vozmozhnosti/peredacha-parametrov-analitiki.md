@@ -167,7 +167,7 @@ window.olchatLinkModifier = {
   }
 
   const SOURCES = {
-    ym: () => cookie("_ym_uid") || cookie("_ym_d"),
+    ym: () => cookie("_ym_uid"),
     ga: () => (/^GA\d+\.[\d-]+\.(\d+\.\d+)$/.exec(cookie("_ga")) || [])[1],
     roistat: () => cookie("roistat_visit"),
     calltouch_session_id: () => calltouch("sessionId", "mod_id"),
