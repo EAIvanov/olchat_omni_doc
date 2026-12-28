@@ -16,9 +16,9 @@ hidden: true
 
 * **Линия** — выберите Открытую линию, к которой подключён МАКС Бот. Обязательное поле.
 * **ID чата МАКС** — укажите числовой идентификатор чата; у группы и канала — со знаком минус. Обязательное поле.
-* **Запускать от имени** — выберите пользователя, от имени которого будет запускаться робот.<br>
+*   **Запускать от имени** — выберите пользователя, от имени которого будет запускаться робот.<br>
 
-<figure><img src="../../../.gitbook/assets/image (1221).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/{78B67D68-73DE-427B-8D85-A91BD3C71BDE}.png" alt=""><figcaption></figcaption></figure>
 
 После заполнения параметров нажмите **СОХРАНИТЬ**.
 
@@ -51,4 +51,4 @@ hidden: true
 
 Остальные параметры можно оставить без изменений.
 
-<figure><img src="../../../.gitbook/assets/{1E623D2F-E500-47A1-A167-10A307A6FB3E}.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/{4983A3FA-5B8D-44E0-8E7A-50E093C3BA11}.png" alt=""><figcaption></figcaption></figure>

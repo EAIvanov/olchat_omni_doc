@@ -27,12 +27,12 @@ hidden: true
 Заполните хотя бы одно из полей: «ID контакта в МАКС» или «Данные карточки контакта». Без них карточка не отправляется.
 {% endhint %}
 
-<figure><img src="../../../.gitbook/assets/{C91D09DE-E037-4630-817B-AC7C75399D35}.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/{8C9C8724-8E7C-46B2-9B5E-024E742530EB}.png" alt=""><figcaption></figcaption></figure>
 
-3. Запустите бизнес-процесс.
-
-Сохраните настройки и запустите бизнес-процесс на нужной сущности CRM.
+3. Сохраните настройки.
 
 ### Результат
 
 Клиент получает карточку контакта.
+
+<figure><img src="../../../.gitbook/assets/{798D2BCB-C831-427A-AE74-147EBCE8ADE0}.png" alt=""><figcaption></figcaption></figure>
