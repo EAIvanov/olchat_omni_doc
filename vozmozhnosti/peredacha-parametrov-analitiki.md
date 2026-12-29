@@ -149,13 +149,13 @@ window.olchatLinkModifier = {
 
   // Значение из адреса страницы действует до конца сессии посетителя, в том числе в новых вкладках.
   // Записывается один раз: нажатие в старой вкладке не должно вернуть код прежней рекламы.
-  const recorded = {};
+  const recorded = new Map();
   function fromAddress(param) {
     const name = "olchat_lm_" + encodeURIComponent(param);
     const value = new URLSearchParams(location.search).get(param);
     if (!value) return decodeURIComponent(cookie(name));
-    if (recorded[param] !== value) {
-      recorded[param] = value;
+    if (recorded.get(param) !== value) {
+      recorded.set(param, value);
       document.cookie = `${name}=${encodeURIComponent(value)}; path=/; SameSite=Lax`;
     }
     return value;
