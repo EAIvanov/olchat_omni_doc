@@ -58,6 +58,7 @@
 ## Возможности
 
 * [Виджет на сайт](vozmozhnosti/vidzhet-na-sait.md)
+* [Передача параметров аналитики в CRM](vozmozhnosti/peredacha-parametrov-analitiki.md)
 * [Шаблоны сообщений](vozmozhnosti/shablony-soobshenii.md)
 * [Бот-помощник](vozmozhnosti/bot-pomoshnik.md)
 * [Шорткоды](vozmozhnosti/shortkody.md)
